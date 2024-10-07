@@ -9,8 +9,8 @@ La librería que se ha utilizado para implementar toda la funcionalidad en JavaS
 La raiz de la aplicación tiene este aspecto
 ![image](https://github.com/rmguadalajara/uah-geoportal/assets/131444334/f2733e8b-f23c-419e-8083-7c2a731fe871)
 En ella se puede ver:
-### 1. Fichero index.html: 
-Es la página de inicio de la aplicación. Aquí habrá que hacer las modificaciones que se quieran para la página de landing.
+### 1. Fichero maps.html: 
+Es la página de inicio de la aplicación. Es la única página y es donde estarán alojadas todas las funcionalidades.
 ### 2. El fichero .gitignore: 
 Es un fichero importante, aquí se manejan las exclusiones del repositorio git por tipo o nombre de archivo. Es importante mantenerlo actualizado para evitar subir ficheros innecesarios.
 ### 3. El fichero README.md: 
